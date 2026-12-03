@@ -1,0 +1,29 @@
+# 游戏资产与第三方内容：不进仓库
+extracted/
+references/
+backups/
+tools/bin/
+*.pak
+*.utoc
+*.ucas
+*.uasset
+*.uexp
+*.ubulk
+*.usmap
+
+# 本地杂项
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
+
+# 本地 AI / Agent 配置与运行产物（禁止提交到公开仓库）
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.claude/
+.agents/
+.agent/
+.agent-runs/
+tools/dsh/
+tools/agy/
